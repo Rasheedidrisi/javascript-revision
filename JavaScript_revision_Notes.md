@@ -360,6 +360,33 @@ switch (day) {
 }
 ```
 
+### 2. `switch` Statement
+
+Use `switch` when comparing **one single variable or expression** against multiple **exact values** (strict equality `===`).
+
+* **`case`**: Matches a specific value.
+* **`break`**: Stops the code from falling through into the next case.
+* **`default`**: Runs if no case matches (similar to `else`).
+
+#### Example:
+
+```javascript
+let day = "Monday";
+
+switch (day) {
+  case "Monday":
+    console.log("Start of the work week.");
+    break;
+  case "Friday":
+    console.log("Almost the weekend!");
+    break;
+  default:
+    console.log("Just a regular day.");
+}
+// Output: Start of the work week.
+```
+
+
 **Interview Angle:** 🙂 Medium
 - **Common confusion:** Forgetting `break` in `switch`. Without it, code "falls through" and runs the next cases too.
 
